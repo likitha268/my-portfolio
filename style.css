@@ -1,0 +1,84 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffe6f0;
+    color: #333;
+}
+
+header {
+    background-color: #8e70c9;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #7654b5;
+}
+
+header h1 {
+    color: white;
+}
+
+button {
+    background-color: #8e70c9;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #6545a0;
+}
+
+footer {
+    background-color: #8e70c9;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+.project-card {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #cccccc;
+}
+#welcome-screen {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffe6f0;
+    text-align: center;
+}
+
+#welcome-screen h1 {
+    color: #d96c9d;
+}
