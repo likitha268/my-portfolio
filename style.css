@@ -82,3 +82,63 @@ section {
 #welcome-screen h1 {
     color: #d96c9d;
 }
+/* Make website fit all screen sizes */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+header {
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    margin: 5px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+section {
+    width: 100%;
+    padding: 40px 15px;
+}
+
+/* Phone screens */
+@media (max-width: 600px) {
+    header {
+        padding: 15px 8px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 13px;
+        margin: 4px;
+    }
+
+    section {
+        padding: 30px 12px;
+    }
+
+    .profile-pic {
+        width: 140px;
+        height: 140px;
+    }
+}
